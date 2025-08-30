@@ -1,0 +1,71 @@
+body {
+    height: 100vh;
+    display: flex;
+    transition: background-image 0.8s ease-in-out;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient( to right top, 
+    #051937,
+    #004d7a,
+    #008793,
+    #00bf72,
+    #a8eb12
+    );
+}
+#mybutton1{
+    background-color: #051937;
+    width: 150px;
+    height: 35px;
+    color: #fff;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+    border: 2px solid white;
+    margin: 10px;
+}
+
+#mybutton2{
+    background-color: #008793;
+    width: 150px;
+    height: 35px;
+    color: #fff;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+    border: 2px solid white;
+    margin: 10px;
+}
+section{
+    text-align: center;
+}
+
+#mybutton1:hover, #mybutton2:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+.copycode{
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    font-size: 0.6rem;
+    width: 60%;
+    margin:0 auto;
+    display: block;
+    line-height: 1.4;
+    letter-spacing: 0.2rem;
+    border-left: 3px solid #fff;
+    background-color: rgba(189, 189,189, 0.1);
+    padding: 15px 8px 15px 17px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
