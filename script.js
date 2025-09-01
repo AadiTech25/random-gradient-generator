@@ -1,5 +1,6 @@
 let btn1 = document.getElementById("mybutton1");
 let btn2 = document.getElementById("mybutton2");
+let btn3 = document.getElementById("mybutton3");
 let copyDiv = document.querySelector(".copycode")
 
 let rgb1 = "#000000"; 
@@ -38,7 +39,7 @@ const handleButton2 = () => {
 
 btn1.addEventListener("click" , handleButton1);
 btn2.addEventListener("click" , handleButton2); 
-copyDiv.addEventListener("click", () => {
+btn3.addEventListener("click", () => {
   let code = copyDiv.innerText;
   navigator.clipboard.writeText(code);
   alert(`You copied: ${code}`); 

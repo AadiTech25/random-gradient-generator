@@ -12,6 +12,16 @@ body {
     #a8eb12
     );
 }
+h1 {
+    background-color: rgb(240, 248, 255, 0.5);
+    font-size: 2rem;
+    border: 2px solid white;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
 #mybutton1{
     background-color: #051937;
     width: 150px;
@@ -39,6 +49,21 @@ body {
     border: 2px solid white;
     margin: 10px;
 }
+
+#mybutton3{
+    background-color: #051937;
+    width: 150px;
+    height: 35px;
+    color: #fff;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+    border: 2px solid white;
+    margin: 10px;
+}
+
 section{
     text-align: center;
 }
